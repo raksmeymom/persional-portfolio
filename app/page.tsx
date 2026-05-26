@@ -1,12 +1,12 @@
-import { Navigation } from '@/components/navigation'
-import { Hero } from '@/components/hero'
-import { About } from '@/components/about'
-import { Skills } from '@/components/skills'
-import { Portfolio } from '@/components/portfolio'
-import { Methodology } from '@/components/methodology'
-import { Gallery } from '@/components/gallery'
-import { Contact } from '@/components/contact'
-import { Footer } from '@/components/footer'
+import { Navigation } from "@/components/navigation";
+import { Hero } from "@/components/hero";
+import { About } from "@/components/about";
+import { Skills } from "@/components/skills";
+import { Portfolio } from "@/components/portfolio";
+import { Methodology } from "@/components/methodology";
+import { Gallery } from "@/components/project";
+import { Contact } from "@/components/contact";
+import { Footer } from "@/components/footer";
 
 export default function Page() {
   return (
@@ -23,5 +23,5 @@ export default function Page() {
       </main>
       <Footer />
     </>
-  )
+  );
 }
