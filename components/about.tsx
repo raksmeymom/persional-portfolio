@@ -19,7 +19,7 @@ export function About() {
           {/* Avatar */}
           <div className="shrink-0 w-20 h-20 rounded-full overflow-hidden border-2 border-primary shadow-lg shadow-primary/30">
             <img
-              src="/profile.jpg"
+              src="/image.png"
               alt="Mom Raksmey"
               className="w-full h-full object-cover"
             />

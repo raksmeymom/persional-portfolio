@@ -121,7 +121,7 @@ export function Hero() {
                 }}
               >
                 <img
-                  src="/profile.jpg"
+                  src="/image.png"
                   alt="Mom Raksmey"
                   className="w-full h-full object-cover"
                 />
