@@ -1,4 +1,4 @@
-import { Github, Linkedin, Twitter, Mail } from 'lucide-react'
+import { Github, Linkedin, Twitter, Mail, Instagram } from "lucide-react";
 
 export function Footer() {
   return (
@@ -11,21 +11,33 @@ export function Footer() {
               &gt;_SECURITY
             </div>
             <p className="text-muted-foreground text-sm">
-              Full-stack security specialist | Penetration testing & secure development.
+              Full-stack security specialist | Penetration testing & secure
+              development.
             </p>
           </div>
 
           {/* Quick Links */}
           <div className="space-y-4">
-            <h4 className="font-semibold text-foreground uppercase tracking-wider text-sm">Navigation</h4>
+            <h4 className="font-semibold text-foreground uppercase tracking-wider text-sm">
+              Navigation
+            </h4>
             <div className="space-y-2">
-              <a href="#about" className="link-hover text-muted-foreground text-sm block">
+              <a
+                href="#about"
+                className="link-hover text-muted-foreground text-sm block"
+              >
                 About
               </a>
-              <a href="#portfolio" className="link-hover text-muted-foreground text-sm block">
+              <a
+                href="#portfolio"
+                className="link-hover text-muted-foreground text-sm block"
+              >
                 Portfolio
               </a>
-              <a href="#contact" className="link-hover text-muted-foreground text-sm block">
+              <a
+                href="#contact"
+                className="link-hover text-muted-foreground text-sm block"
+              >
                 Contact
               </a>
             </div>
@@ -33,15 +45,26 @@ export function Footer() {
 
           {/* Resources */}
           <div className="space-y-4">
-            <h4 className="font-semibold text-foreground uppercase tracking-wider text-sm">Resources</h4>
+            <h4 className="font-semibold text-foreground uppercase tracking-wider text-sm">
+              Resources
+            </h4>
             <div className="space-y-2">
-              <a href="#" className="link-hover text-muted-foreground text-sm block">
+              <a
+                href="#"
+                className="link-hover text-muted-foreground text-sm block"
+              >
                 Security Blog
               </a>
-              <a href="#" className="link-hover text-muted-foreground text-sm block">
+              <a
+                href="#"
+                className="link-hover text-muted-foreground text-sm block"
+              >
                 CVE Research
               </a>
-              <a href="#" className="link-hover text-muted-foreground text-sm block">
+              <a
+                href="#"
+                className="link-hover text-muted-foreground text-sm block"
+              >
                 Tools & Scripts
               </a>
             </div>
@@ -49,7 +72,9 @@ export function Footer() {
 
           {/* Social */}
           <div className="space-y-4">
-            <h4 className="font-semibold text-foreground uppercase tracking-wider text-sm">Follow</h4>
+            <h4 className="font-semibold text-foreground uppercase tracking-wider text-sm">
+              Follow
+            </h4>
             <div className="flex gap-4">
               <a
                 href="https://github.com"
@@ -70,16 +95,16 @@ export function Footer() {
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="https://twitter.com"
+                href="https://www.instagram.com/mey52_025?igsh=MWk0ZzNkYzNjbGN2MA=="
                 target="_blank"
                 rel="noopener noreferrer"
                 className="icon-hover text-muted-foreground"
-                aria-label="Twitter"
+                aria-label="Instagram"
               >
-                <Twitter className="w-5 h-5" />
+                <Instagram className="w-5 h-5" />
               </a>
               <a
-                href="mailto:security@example.com"
+                href="mailto:momraksmey5@gmail.com"
                 className="icon-hover text-muted-foreground"
                 aria-label="Email"
               >
@@ -108,5 +133,5 @@ export function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }
